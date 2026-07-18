@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy for SpaceStation</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1c1e21;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background-color: #fff;
+        }
+        header {
+            border-bottom: 1px solid #dddfe2;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            font-size: 28px;
+            margin: 0 0 10px 0;
+            color: #1c1e21;
+        }
+        .last-updated {
+            font-size: 14px;
+            color: #606770;
+            margin: 0;
+        }
+        h2 {
+            font-size: 20px;
+            margin: 30px 0 15px 0;
+            color: #1c1e21;
+            border-bottom: 1px solid #ebedf0;
+            padding-bottom: 8px;
+        }
+        h3 {
+            font-size: 16px;
+            margin: 20px 0 10px 0;
+            color: #1c1e21;
+        }
+        p, li {
+            font-size: 15px;
+            margin: 10px 0;
+        }
+        ul, ol {
+            padding-left: 20px;
+        }
+        ul li {
+            list-style: disc;
+        }
+        ol li {
+            list-style: decimal;
+        }
+        a {
+            color: #1c7ed6;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .summary {
+            background-color: #f5f6f7;
+            border-left: 4px solid #1c7ed6;
+            padding: 15px;
+            margin: 30px 0;
+            font-style: italic;
+            font-size: 15px;
+        }
+        .contact {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #dddfe2;
+            font-size: 14px;
+            color: #606770;
+        }
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #1c1e21;
+                color: #e4e6eb;
+            }
+            header {
+                border-bottom-color: #303338;
+            }
+            h1, h2, h3 {
+                color: #e4e6eb;
+            }
+            .last-updated, .contact {
+                color: #b0b3b8;
+            }
+            .summary {
+                background-color: #242526;
+                border-left-color: #1c7ed6;
+            }
+            a {
+                color: #4593f0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Privacy Policy for SpaceStation</h1>
+        <p class="last-updated"><strong>Last Updated:</strong> July 2026</p>
+    </header>
+
+    <section>
+        <h2>Introduction</h2>
+        <p>SpaceStation (including SpaceStation BETA and MixStation) ("the Extension") is a browser extension that provides a professional multi-line audio mixer, tab capture, soundboard, and DJ player for X (formerly Twitter) Spaces. This privacy policy explains how the Extension handles user data.</p>
+    </section>
+
+    <section>
+        <h2>Data Collection and Usage</h2>
+
+        <h3>What Data We Access</h3>
+        <p>The Extension accesses the following data <strong>locally in your browser</strong>:</p>
+        <ol>
+            <li><strong>Audio Streams (with your explicit action)</strong>
+                <ul>
+                    <li>Microphone or other input devices you select when using Line 1 / voice features</li>
+                    <li>Tab audio you choose to share via Chrome’s tab capture / share dialog (e.g. music apps or other tabs)</li>
+                    <li>Local audio files and stream URLs you load into MixStation or the soundboard</li>
+                    <li>Audio is mixed and processed only in your browser; it is sent into an X Space only when you use Go Live / ON AIR as intended</li>
+                </ul>
+            </li>
+            <li><strong>X / Spaces Session Context</strong>
+                <ul>
+                    <li>Session-related tokens and identifiers needed for certain Spaces features (for example chat or title helpers) are kept <strong>in memory only</strong> while the Extension is active</li>
+                    <li>These values are not written to remote developer servers and are redacted from any debug log export</li>
+                    <li>The Extension operates on x.com / twitter.com pages you open and uses your existing browser session with X</li>
+                </ul>
+            </li>
+            <li><strong>User Preferences and Local Library Data</strong>
+                <ul>
+                    <li>Agreement / onboarding state, mixer settings, levels, EQ, effects, and UI preferences</li>
+                    <li>MixStation playlist metadata, favorites, and similar local library data</li>
+                    <li>Soundboard / sample data you load, stored locally (e.g. Chrome storage or IndexedDB on your device)</li>
+                    <li>Stored using Chrome’s storage APIs (and related browser storage) on your device only</li>
+                </ul>
+            </li>
+            <li><strong>Tab Metadata (for capture UX)</strong>
+                <ul>
+                    <li>Limited tab information (such as titles of open tabs) may be used so you can pick a music source or label a line</li>
+                    <li>Used only to support capture and labeling features you initiate</li>
+                </ul>
+            </li>
+            <li><strong>Optional Debug Logs (user-initiated)</strong>
+                <ul>
+                    <li>If you enable debug logging and export a log ZIP for support, logs are generated on your device</li>
+                    <li>Exports are scrubbed of session tokens and cookies before download</li>
+                    <li>You control whether to share any exported file with support</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h3>How We Use This Data</h3>
+        <p>All processing happens <strong>locally in your browser</strong> to provide features such as:</p>
+        <ul>
+            <li>Multi-line mixing (mic, tab capture, MixStation, soundboard)</li>
+            <li>Voice effects, ducking, EQ, and levels</li>
+            <li>Sharing mixed audio into X Spaces when you Go Live</li>
+            <li>MixStation DJ playback from local files or URLs you supply</li>
+            <li>Remembering your settings and library preferences</li>
+            <li>Optional support diagnostics you choose to export</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Permissions</h2>
+        <p>The Extension requests Chrome permissions only as needed for its features, including:</p>
+        <ul>
+            <li><strong>storage</strong> — save settings and local library data on your device</li>
+            <li><strong>tabs / activeTab / scripting</strong> — open the UI, work with your Space tab, and support capture workflows</li>
+            <li><strong>tabCapture / offscreen</strong> — capture audio from tabs you choose to share</li>
+            <li><strong>Host access</strong> to x.com / twitter.com (and related X hosts) for Spaces functionality</li>
+            <li><strong>Host access</strong> to selected music / media sites (e.g. Spotify, YouTube, Suno, SoundCloud, and similar allowlisted hosts) solely to support tab capture and related capture UX when you use those sites</li>
+            <li><strong>declarativeNetRequest</strong> (where used) — technical network rules needed for capture / media reliability in the browser; not used to sell or harvest personal data</li>
+        </ul>
+        <p>The Extension does not use broad unrestricted access to every website. Music-site host permissions are for capture of tabs you open and choose to share, not for background tracking of your browsing.</p>
+    </section>
+
+    <section>
+        <h2>Data Transmission</h2>
+        <p><strong>Important:</strong> The Extension does <strong>not</strong> transmit your personal data, settings, audio libraries, or session tokens to servers controlled by the Extension developer. The Extension does not include third-party analytics SDKs or tracking pixels.</p>
+        <p>Depending on how you use it, the Extension may communicate with:</p>
+        <ul>
+            <li><strong>X / Twitter’s official services</strong> — as part of using Spaces on x.com / twitter.com with your existing account and browser session. That traffic is subject to <a href="https://twitter.com/privacy" target="_blank" rel="noopener">X’s Privacy Policy</a>.</li>
+            <li><strong>Music or media sites and stream URLs you open or enter</strong> — for example when a tab you capture loads content from that site, or when MixStation requests a stream URL you provided. Those services have their own privacy policies.</li>
+        </ul>
+        <p>Audio you intentionally put ON AIR is delivered into the X Space you are participating in (the purpose of the product). The Extension developer does not operate a separate cloud service that receives your mixed audio or library files.</p>
+    </section>
+
+    <section>
+        <h2>Data Storage</h2>
+        <ul>
+            <li>Mixer settings, preferences, MixStation metadata/favorites, and similar data are stored <strong>locally</strong> via Chrome storage (and related on-device storage)</li>
+            <li>Session tokens used for Spaces helpers remain in memory only and are not persisted to developer servers</li>
+            <li>Local audio files you load stay on your device unless you choose to stream them into a Space</li>
+            <li>No Extension-owned remote database stores your personal content</li>
+            <li>Uninstalling the Extension or clearing site/extension data removes locally stored Extension data</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Third-Party Services</h2>
+        <p>The Extension is designed to work with:</p>
+        <ul>
+            <li>X / Twitter (x.com, twitter.com, and related Spaces infrastructure)</li>
+            <li>Music and media platforms you choose to open in tabs for capture (examples of allowlisted hosts may include Spotify, YouTube, Suno, SoundCloud, Apple Music, and similar services listed in the Extension’s permissions)</li>
+            <li>Any stream or media URL you voluntarily enter into MixStation</li>
+        </ul>
+        <p>Your use of those services is governed by their own terms and privacy policies. The Extension developer is not responsible for third-party services’ data practices.</p>
+    </section>
+
+    <section>
+        <h2>Data We Do NOT Collect</h2>
+        <p>We do not:</p>
+        <ul>
+            <li>Sell or rent your data</li>
+            <li>Run third-party advertising analytics inside the Extension</li>
+            <li>Build profiles of your browsing across the web</li>
+            <li>Upload your MixStation library, soundboard samples, or settings to developer-controlled servers</li>
+            <li>Transmit unredacted session tokens or cookies to the developer for analytics</li>
+            <li>Require you to create a separate SpaceStation account with the Extension developer</li>
+        </ul>
+        <p>Access to the Extension may be managed outside the Extension (for example subscriber onboarding via X). That process is separate from runtime data collection by the Extension itself.</p>
+    </section>
+
+    <section>
+        <h2>Children’s Privacy</h2>
+        <p>The Extension is not directed at children under 13, and we do not knowingly collect personal information from children through the Extension.</p>
+    </section>
+
+    <section>
+        <h2>Your Rights</h2>
+        <p>You have control over your data:</p>
+        <ul>
+            <li>Most processing happens locally in your browser on your device</li>
+            <li>You can revoke microphone or tab-share permissions via Chrome / system settings</li>
+            <li>You can clear Extension storage or uninstall the Extension at any time</li>
+            <li>You decide whether to export and share any debug logs</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Changes will be reflected in the “Last Updated” date at the top of this policy. The current version is published at this GitHub repository / GitHub Pages URL.</p>
+    </section>
+
+    <div class="summary">
+        <p><strong>Summary:</strong> SpaceStation processes audio and settings locally in your browser so you can mix and share into X Spaces. It does not send your library, settings, or unredacted session data to developer servers, and it does not use third-party analytics. It only talks to X and to media sites/URLs you choose as part of normal capture and playback.</p>
+    </div>
+
+    <footer class="contact">
+        <h2>Contact</h2>
+        <p>If you have questions about this privacy policy, please email <a href="mailto:blankspeaker@outlook.com">blankspeaker@outlook.com</a></p>
+        <p>Extension developer: Blankspeaker · <a href="https://x.com/blankspeaker" target="_blank" rel="noopener">@blankspeaker</a> on X</p>
+    </footer>
+</body>
+</html>

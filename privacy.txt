@@ -1,0 +1,132 @@
+# Privacy Policy for SpaceStation
+
+**Last Updated:** July 2026
+
+## Introduction
+
+SpaceStation (including SpaceStation BETA and MixStation) ("the Extension") is a browser extension that provides a professional multi-line audio mixer, tab capture, soundboard, and DJ player for X (formerly Twitter) Spaces. This privacy policy explains how the Extension handles user data.
+
+## Data Collection and Usage
+
+### What Data We Access
+
+The Extension accesses the following data locally in your browser:
+
+1. **Audio Streams (with your explicit action)**
+   - Microphone or other input devices you select when using Line 1 / voice features
+   - Tab audio you choose to share via Chrome’s tab capture / share dialog
+   - Local audio files and stream URLs you load into MixStation or the soundboard
+   - Audio is mixed and processed only in your browser; it is sent into an X Space only when you use Go Live / ON AIR as intended
+
+2. **X / Spaces Session Context**
+   - Session-related tokens and identifiers needed for certain Spaces features are kept in memory only while the Extension is active
+   - These values are not written to remote developer servers and are redacted from any debug log export
+   - The Extension operates on x.com / twitter.com pages you open and uses your existing browser session with X
+
+3. **User Preferences and Local Library Data**
+   - Agreement / onboarding state, mixer settings, levels, EQ, effects, and UI preferences
+   - MixStation playlist metadata, favorites, and similar local library data
+   - Soundboard / sample data you load, stored locally on your device
+   - Stored using Chrome’s storage APIs (and related browser storage) on your device only
+
+4. **Tab Metadata (for capture UX)**
+   - Limited tab information (such as titles of open tabs) may be used so you can pick a music source or label a line
+   - Used only to support capture and labeling features you initiate
+
+5. **Optional Debug Logs (user-initiated)**
+   - If you enable debug logging and export a log ZIP for support, logs are generated on your device
+   - Exports are scrubbed of session tokens and cookies before download
+   - You control whether to share any exported file with support
+
+### How We Use This Data
+
+All processing happens locally in your browser to provide features such as:
+
+- Multi-line mixing (mic, tab capture, MixStation, soundboard)
+- Voice effects, ducking, EQ, and levels
+- Sharing mixed audio into X Spaces when you Go Live
+- MixStation DJ playback from local files or URLs you supply
+- Remembering your settings and library preferences
+- Optional support diagnostics you choose to export
+
+## Permissions
+
+The Extension requests Chrome permissions only as needed for its features, including:
+
+- storage — save settings and local library data on your device
+- tabs / activeTab / scripting — open the UI, work with your Space tab, and support capture workflows
+- tabCapture / offscreen — capture audio from tabs you choose to share
+- Host access to x.com / twitter.com for Spaces functionality
+- Host access to selected music / media sites solely to support tab capture when you use those sites
+- declarativeNetRequest (where used) — technical network rules needed for capture / media reliability; not used to sell or harvest personal data
+
+The Extension does not use broad unrestricted access to every website. Music-site host permissions are for capture of tabs you open and choose to share, not for background tracking of your browsing.
+
+## Data Transmission
+
+Important: The Extension does not transmit your personal data, settings, audio libraries, or session tokens to servers controlled by the Extension developer. The Extension does not include third-party analytics SDKs or tracking pixels.
+
+Depending on how you use it, the Extension may communicate with:
+
+- X / Twitter’s official services — as part of using Spaces on x.com / twitter.com with your existing account and browser session (see X’s Privacy Policy: https://twitter.com/privacy)
+- Music or media sites and stream URLs you open or enter — when a tab you capture loads content from that site, or when MixStation requests a stream URL you provided
+
+Audio you intentionally put ON AIR is delivered into the X Space you are participating in. The Extension developer does not operate a separate cloud service that receives your mixed audio or library files.
+
+## Data Storage
+
+- Mixer settings, preferences, MixStation metadata/favorites, and similar data are stored locally via Chrome storage
+- Session tokens used for Spaces helpers remain in memory only
+- Local audio files you load stay on your device unless you choose to stream them into a Space
+- No Extension-owned remote database stores your personal content
+- Uninstalling the Extension or clearing extension data removes locally stored Extension data
+
+## Third-Party Services
+
+The Extension is designed to work with:
+
+- X / Twitter (x.com, twitter.com, and related Spaces infrastructure)
+- Music and media platforms you choose to open in tabs for capture
+- Any stream or media URL you voluntarily enter into MixStation
+
+Your use of those services is governed by their own terms and privacy policies.
+
+## Data We Do NOT Collect
+
+We do not:
+
+- Sell or rent your data
+- Run third-party advertising analytics inside the Extension
+- Build profiles of your browsing across the web
+- Upload your MixStation library, soundboard samples, or settings to developer-controlled servers
+- Transmit unredacted session tokens or cookies to the developer for analytics
+- Require you to create a separate SpaceStation account with the Extension developer
+
+Access to the Extension may be managed outside the Extension (for example subscriber onboarding via X). That process is separate from runtime data collection by the Extension itself.
+
+## Children’s Privacy
+
+The Extension is not directed at children under 13, and we do not knowingly collect personal information from children through the Extension.
+
+## Your Rights
+
+You have control over your data:
+
+- Most processing happens locally in your browser on your device
+- You can revoke microphone or tab-share permissions via Chrome / system settings
+- You can clear Extension storage or uninstall the Extension at any time
+- You decide whether to export and share any debug logs
+
+## Changes to This Policy
+
+We may update this privacy policy from time to time. Changes will be reflected in the “Last Updated” date at the top of this policy.
+
+## Contact
+
+If you have questions about this privacy policy, please email blankspeaker@outlook.com
+
+Extension developer: Blankspeaker · https://x.com/blankspeaker
+
+---
+
+**Summary:** SpaceStation processes audio and settings locally in your browser so you can mix and share into X Spaces. It does not send your library, settings, or unredacted session data to developer servers, and it does not use third-party analytics. It only talks to X and to media sites/URLs you choose as part of normal capture and playback.
